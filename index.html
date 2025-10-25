@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>English with AI Bayan v4.1-6</title>
+<link rel="icon" href="assets/favicon.svg"/><link rel="manifest" href="manifest.webmanifest"/>
+<meta name="theme-color" content="#F3E4C4"/><link rel="stylesheet" href="style.css"/>
+</head><body>
+<div id="pinOverlay"><div class="pinbox">
+  <h2>🔐 Enter PIN to Open English with AI Bayan</h2>
+  <div class="muted">Access is protected. Please enter your 4-digit PIN.</div>
+  <div class="pinfield">
+    <input maxlength="1" inputmode="numeric"/><input maxlength="1" inputmode="numeric"/><input maxlength="1" inputmode="numeric"/><input maxlength="1" inputmode="numeric"/>
+  </div>
+  <div class="pin-actions"><button id="unlockBtn" class="btn">Unlock</button></div>
+  <div id="pinError" class="error"></div>
+</div></div>
+
+<header class="appbar"><div class="brand"><img src="assets/ai_bayan.png"><div><h1>English with AI Bayan v4.1-6</h1><div class="muted">Smart English Trainer · 🇬🇧 British voice · PWA</div></div></div>
+<div class="actions"><button id="printBtn" class="btn slim">📄 Export PDF</button><button id="settingsBtn" class="btn slim">⚙️ Settings</button><button id="langBtn" class="btn slim ghost">EN / RU</button></div></header>
+
+<main class="container">
+<section class="card" id="menuView">
+  <div class="hero"><img src="assets/ai_bayan.png"><div><div class="muted">Hello! I’m AI Bayan — your English friend.</div><h2 style="margin:6px 0 0;color:#14407F">Let’s start learning together!</h2></div></div>
+  <div class="menu">
+    <div class="row"><a class="big" data-go="grammar">Grammar Trainer</a><a class="big" data-go="vocabulary">Vocabulary Trainer</a></div>
+    <div class="row"><a class="big" data-go="phonics">Phonics Trainer</a><a class="big" data-go="reading">Reading Practice</a></div>
+    <div class="row"><a class="big" data-go="writing">Writing Dictation</a><a class="big" data-go="listening">Listening Trainer</a></div>
+    <div class="row"><a class="big" data-go="speaking">Speaking Trainer</a><a class="big" data-go="quiz">Mini-Quiz</a></div>
+  </div>
+</section>
+
+<section class="card hidden" id="sectionView">
+  <div id="sectionHeader"></div>
+  <div class="qbox"><div class="badge" id="qCounter">Question 1 / 10</div><div class="progress"><span id="progFill"></span></div></div>
+  <article id="sectionBody" class="qbox"></article>
+  <div class="navQA">
+    <button id="prevBtn" class="btn ghost">← Back</button>
+    <button id="nextBtn" class="btn">Next →</button>
+  </div>
+  <button id="backBtn" class="btn ghost" style="margin-top:10px">← Back to Menu</button>
+</section></main>
+
+<footer class="bar"><button id="speakBtn" class="btn">🔊 Read (EN-GB)</button><button id="chatBtn" class="btn">💬 AI Bayan</button></footer>
+
+<div id="chatPanel">
+  <div class="chatHead"><img src="assets/ai_bayan.png"><strong>AI Bayan</strong><span class="badge">offline helper</span></div>
+  <div class="chatBody" id="chatBody">
+    <div class="msg mBot">Hello! I’m AI Bayan — your English friend. How can I help you?</div>
+  </div>
+  <div class="chatInput"><input id="chatInput" placeholder="Ask me about grammar, words, or pronunciation..."><button id="chatSend" class="btn slim">Send</button></div>
+</div>
+
+<script src="app.js"></script>
+</body></html>
